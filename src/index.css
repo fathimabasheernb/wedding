@@ -1,1 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
 @import "tailwindcss";
+
+:root {
+  --sage: #82947C;
+  --sage-dark: #536B55;
+  --sage-deep: #344B38;
+  --sage-light: #E9EFE5;
+
+  --cream: #FAF9F3;
+  --ivory: #FFFDF8;
+  --gold: #C5A66B;
+  --gold-light: #E5D4AD;
+
+  --text-dark: #303B31;
+  --text-muted: #858C82;
+
+  --white: #FFFFFF;
+  --border: #E7E9DF;
+
+  --shadow: 0 8px 30px rgba(52, 75, 56, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'DM Sans', sans-serif;
+  background: var(--cream);
+  color: var(--text-dark);
+  overflow-x: hidden;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: 'Playfair Display', serif;
+}

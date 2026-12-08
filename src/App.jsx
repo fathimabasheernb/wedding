@@ -6,7 +6,8 @@ import FeaturedVenues from "./components/FeaturedVenues";
 import WeddingServices from "./components/WeddingServices";
 import Catering from "./components/Catering";
 import CustomCreations from "./components/CustomCreations";
-import Inspiration from "./components/Inspriration";
+import Inspiration from "./components/Inspiration";
+import WhyChooseUs from "./components/WhyChooseUs";
 import Footer from "./components/Footer";
 
 function App() {
@@ -22,6 +23,7 @@ function App() {
       <Catering />
       <CustomCreations />
       <Inspiration />
+      <WhyChooseUs />
       <Footer />
 
       <main id="home">
