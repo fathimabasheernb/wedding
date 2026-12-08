@@ -6,7 +6,7 @@ import FeaturedVenues from "./components/FeaturedVenues";
 import WeddingServices from "./components/WeddingServices";
 import Catering from "./components/Catering";
 import CustomCreations from "./components/CustomCreations";
-import Inspiration from "./components/Inspiration";
+import Inspiration from "./components/Inspriration";
 import Footer from "./components/Footer";
 
 function App() {

@@ -1,9 +1,8 @@
 import React, { useState } from "react";
 
 import {
-  Instagram,
-  Facebook,
-  Youtube,
+  Camera,
+  Users,
   Mail,
   Phone,
   MapPin,
@@ -14,7 +13,6 @@ import {
 import "../styles/Footer.css";
 
 function Footer() {
-
   const [email, setEmail] = useState("");
 
   const handleSubscribe = (e) => {
@@ -31,13 +29,10 @@ function Footer() {
 
   return (
     <footer className="marketplace-footer">
-
       <div className="footer-main container">
 
         {/* Brand Section */}
-
         <div className="footer-brand">
-
           <div className="footer-logo">
             <div className="footer-logo-icon">W</div>
 
@@ -54,28 +49,22 @@ function Footer() {
           </p>
 
           <div className="footer-socials">
+  <a href="#instagram" aria-label="Instagram">
+    ◎
+  </a>
 
-            <a href="#instagram" aria-label="Instagram">
-              <Instagram size={18} />
-            </a>
+  <a href="#facebook" aria-label="Facebook">
+    f
+  </a>
 
-            <a href="#facebook" aria-label="Facebook">
-              <Facebook size={18} />
-            </a>
-
-            <a href="#youtube" aria-label="YouTube">
-              <Youtube size={18} />
-            </a>
-
-          </div>
-
+  <a href="#youtube" aria-label="YouTube">
+    ▶
+  </a>
+</div>
         </div>
 
-
         {/* Quick Links */}
-
         <div className="footer-column">
-
           <h3>Explore</h3>
 
           <ul>
@@ -86,14 +75,10 @@ function Footer() {
             <li><a href="#creations">Custom Creations</a></li>
             <li><a href="#inspiration">Inspiration Gallery</a></li>
           </ul>
-
         </div>
 
-
         {/* Vendor Links */}
-
         <div className="footer-column">
-
           <h3>For Partners</h3>
 
           <ul>
@@ -104,14 +89,10 @@ function Footer() {
             <li><a href="#seller">Sell Custom Creations</a></li>
             <li><a href="#partner">Partner With Us</a></li>
           </ul>
-
         </div>
 
-
         {/* Support */}
-
         <div className="footer-column footer-contact">
-
           <h3>Get in Touch</h3>
 
           <p>
@@ -134,16 +115,11 @@ function Footer() {
             <a href="#privacy">Privacy Policy</a>
             <a href="#terms">Terms & Conditions</a>
           </div>
-
         </div>
-
       </div>
 
-
       {/* Newsletter */}
-
       <div className="footer-newsletter container">
-
         <div>
           <span className="newsletter-label">STAY INSPIRED</span>
 
@@ -155,7 +131,6 @@ function Footer() {
         </div>
 
         <form onSubmit={handleSubscribe}>
-
           <input
             type="email"
             placeholder="Enter your email address"
@@ -168,18 +143,12 @@ function Footer() {
             Subscribe
             <ArrowRight size={17} />
           </button>
-
         </form>
-
       </div>
 
-
       {/* Bottom Footer */}
-
       <div className="footer-bottom">
-
         <div className="container footer-bottom-content">
-
           <p>
             © {new Date().getFullYear()} Wedding Marketplace.
             All rights reserved.
@@ -188,11 +157,8 @@ function Footer() {
           <p className="footer-made">
             Made with <Heart size={14} fill="currentColor" /> for beautiful beginnings.
           </p>
-
         </div>
-
       </div>
-
     </footer>
   );
 }
